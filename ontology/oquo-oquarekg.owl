@@ -20,7 +20,6 @@
      xmlns:schema1="http://schema.org/"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
      xmlns:QualityModel="http://purl.org/net/QualityModel#"
-     xmlns:oquo-oquarekg="https://purl.org/oquo-oquarekg#"
      xmlns:oquo-oquarekg-qm="https://purl.org/oquo-oquarekg-qm#">
     <owl:Ontology rdf:about="https://purl.org/oquo-oquarekg">
         <owl:versionIRI rdf:resource="https://purl.org/oquo-oquarekg/v1.0.0"/>
@@ -1670,6 +1669,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The mean number of annotation properties per instance of the graph.</obo:IAO_0000115>
         <rdfs:label>KG annotation richness metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1681,6 +1681,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The mean number of classes associated with each instance of the graph.</obo:IAO_0000115>
         <rdfs:label>KG classes per instance metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1692,6 +1693,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of literals of the graph whose lexical form is valid for their datatype, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG compatible datatype metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1703,6 +1705,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of distinct URIs of the graph that can be dereferenced, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG dereferenceability of the URI metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1714,6 +1717,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The total number of descriptions associated with instances divided by the total number of instances of the graph.</obo:IAO_0000115>
         <rdfs:label>KG descriptions per instance metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1725,6 +1729,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The number of different serialisation formats declared in the metadata of the graph.</obo:IAO_0000115>
         <rdfs:label>KG different serialisation formats metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1736,6 +1741,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#LowerBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of entities of the graph that lack an RDF type, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG entities with no type metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1747,6 +1753,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The proportion of assertions of the graph that have terms for capturing their evidence.</obo:IAO_0000115>
         <rdfs:label>KG evidence metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1758,6 +1765,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of redundant instances of the graph, that is, instances that are not unique, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG extensional conciseness metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1767,6 +1775,7 @@
 
     <owl:NamedIndividual rdf:about="https://purl.org/oquo-oquarekg#KGHumanReadableLicenseMetricFalse">
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Measurement_scale_category"/>
+        <obo:IAO_0000115 xml:lang="en">Category of the raw scale of the KG human-readable license metric that represents the value false.</obo:IAO_0000115>
         <rdfs:label>false</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1780,6 +1789,7 @@
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
         <om-1:element rdf:resource="https://purl.org/oquo-oquarekg#KGHumanReadableLicenseMetricFalse"/>
         <om-1:element rdf:resource="https://purl.org/oquo-oquarekg#KGHumanReadableLicenseMetricTrue"/>
+        <obo:IAO_0000115 xml:lang="en">Whether a human-readable licensing description is provided for the graph (true) or not (false).</obo:IAO_0000115>
         <rdfs:label>KG human-readable license metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1789,6 +1799,7 @@
 
     <owl:NamedIndividual rdf:about="https://purl.org/oquo-oquarekg#KGHumanReadableLicenseMetricTrue">
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Measurement_scale_category"/>
+        <obo:IAO_0000115 xml:lang="en">Category of the raw scale of the KG human-readable license metric that represents the value true.</obo:IAO_0000115>
         <rdfs:label>true</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1800,6 +1811,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of vocabularies used in the graph that are declared in its metadata (void:vocabulary), from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG indication of used vocabularies metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1811,6 +1823,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#LowerBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of instances of the graph assigned more than one RDF type, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG instances with multiple types metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1822,6 +1835,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#LowerBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of instances of the graph that lack a description, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG instances with no description metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1833,6 +1847,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#LowerBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of instances of the graph that lack a name, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG instances with no name metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1844,6 +1859,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#LowerBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of instances of the graph that lack a synonym, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG instances with no synonym metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1853,6 +1869,7 @@
 
     <owl:NamedIndividual rdf:about="https://purl.org/oquo-oquarekg#KGMachineReadableLicenseMetricFalse">
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Measurement_scale_category"/>
+        <obo:IAO_0000115 xml:lang="en">Category of the raw scale of the KG machine-readable license metric that represents the value false.</obo:IAO_0000115>
         <rdfs:label>false</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1866,6 +1883,7 @@
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
         <om-1:element rdf:resource="https://purl.org/oquo-oquarekg#KGMachineReadableLicenseMetricFalse"/>
         <om-1:element rdf:resource="https://purl.org/oquo-oquarekg#KGMachineReadableLicenseMetricTrue"/>
+        <obo:IAO_0000115 xml:lang="en">Whether the graph has a valid machine-readable license (true) or not (false).</obo:IAO_0000115>
         <rdfs:label>KG machine-readable license metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1875,6 +1893,7 @@
 
     <owl:NamedIndividual rdf:about="https://purl.org/oquo-oquarekg#KGMachineReadableLicenseMetricTrue">
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Measurement_scale_category"/>
+        <obo:IAO_0000115 xml:lang="en">Category of the raw scale of the KG machine-readable license metric that represents the value true.</obo:IAO_0000115>
         <rdfs:label>true</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1886,6 +1905,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#LowerBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of uses of classes and properties of the graph that are not in their correct RDF position, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG misplaced classes or properties metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1897,6 +1917,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#LowerBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of OWL datatype and object properties of the graph that are attached to values or entities of the wrong kind, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG misused OWL datatype or object properties metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1908,6 +1929,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The number of names associated with instances divided by the total number of instances of the graph.</obo:IAO_0000115>
         <rdfs:label>KG names per instance metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1919,6 +1941,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The degree to which the graph provides basic provenance information, such as its creator or publisher, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG provision of basic provenance information metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1930,6 +1953,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The average number of relations per node of the graph.</obo:IAO_0000115>
         <rdfs:label>KG relations per node metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1941,6 +1965,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of terms used in the graph that are reused from other vocabularies, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG re-use of existing terms metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1952,6 +1977,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The number of synonyms associated with instances divided by the total number of instances of the graph.</obo:IAO_0000115>
         <rdfs:label>KG synonyms per instance metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1963,6 +1989,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of resources of the graph that have provenance information about the origin of their data, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG traceability of the data metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1974,6 +2001,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#LowerBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of classes and properties used in the graph that are deprecated, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG usage of deprecated classes or properties metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1985,6 +2013,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
+        <obo:IAO_0000115 xml:lang="en">The number of languages used in the literals of the graph.</obo:IAO_0000115>
         <rdfs:label>KG usage of multiple languages metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -1996,6 +2025,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#LowerBest"/>
+        <obo:IAO_0000115 xml:lang="en">The ratio of classes and properties used in the graph that are not described with ontology terms, from 0 to 1.</obo:IAO_0000115>
         <rdfs:label>KG usage of undefined classes and properties metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -2005,6 +2035,7 @@
 
     <owl:NamedIndividual rdf:about="https://purl.org/oquo-oquarekg#KGValidFormatMetricFalse">
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Measurement_scale_category"/>
+        <obo:IAO_0000115 xml:lang="en">Category of the raw scale of the KG valid format metric that represents the value false.</obo:IAO_0000115>
         <rdfs:label>false</rdfs:label>
     </owl:NamedIndividual>
     
@@ -2018,6 +2049,7 @@
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
         <om-1:element rdf:resource="https://purl.org/oquo-oquarekg#KGValidFormatMetricFalse"/>
         <om-1:element rdf:resource="https://purl.org/oquo-oquarekg#KGValidFormatMetricTrue"/>
+        <obo:IAO_0000115 xml:lang="en">Whether the serialisation format of the graph conforms to a recognised RDF syntax specification (true) or not (false).</obo:IAO_0000115>
         <rdfs:label>KG valid format metric scale</rdfs:label>
     </owl:NamedIndividual>
     
@@ -2027,6 +2059,7 @@
 
     <owl:NamedIndividual rdf:about="https://purl.org/oquo-oquarekg#KGValidFormatMetricTrue">
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Measurement_scale_category"/>
+        <obo:IAO_0000115 xml:lang="en">Category of the raw scale of the KG valid format metric that represents the value true.</obo:IAO_0000115>
         <rdfs:label>true</rdfs:label>
     </owl:NamedIndividual>
     
